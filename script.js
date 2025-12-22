@@ -1,4 +1,4 @@
-let odstavec = document.getElementById("odstavec");
+let odstavec = document.getElementById("skore");
 let cena1 = document.getElementById("cena1")
 let cena2 = document.getElementById("cena2")
 let button = document.getElementById("button")

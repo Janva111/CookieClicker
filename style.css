@@ -1,16 +1,24 @@
 body {
-    background-color: rgb(255, 195, 139);
     display: flex;
     justify-content: center;
     align-items: center;
     margin: 0;
     min-height: 100vh;
+    background:
+        repeating-linear-gradient(45deg,
+            rgba(255, 255, 255, 0.015) 0px,
+            rgba(255, 255, 255, 0.015) 2px,
+            transparent 2px,
+            transparent 6px),
+        url(background.jpg) no-repeat center bottom;
 
+    background-size: cover;
+    background-attachment: fixed;
+    background-blend-mode: overlay;
 
 }
 
 #button {
-
     background-color: transparent;
     border: none;
     color: inherit;
@@ -18,7 +26,7 @@ body {
     cursor: pointer;
 }
 
-#obchod{
+#obchod {
     position: absolute;
     bottom: 20px;
     right: 20px;
@@ -31,7 +39,7 @@ body {
     padding: 10px 20px;
 }
 
-#reset{
+#reset {
     position: absolute;
     bottom: 20px;
     left: 20px;
@@ -43,9 +51,9 @@ body {
     padding: 10px 20px;
 }
 
-#kosik{
+#kosik {
     position: relative;
-    background-color: rgba(118, 59, 0, 0.5);
+    background-color: rgba(0, 234, 255, 0.5);
     border-radius: 20px;
     border: none;
     color: inherit;
@@ -57,16 +65,16 @@ body {
 
 
 #kosik h2 {
-  position: absolute;
-  font-size: 40px;
-  top: 145px;  
-  left: 45px;    
-  font-family: 'Seven Segment', monospace;
+    position: absolute;
+    font-size: 40px;
+    top: 145px;
+    left: 45px;
+    font-family: 'Seven Segment', monospace;
 }
 
-#auto{
+#auto {
     position: relative;
-    background-color: rgba(118, 59, 0, 0.5);
+    background-color: rgba(0, 234, 255, 0.5);
     border-radius: 20px;
     border: none;
     color: inherit;
@@ -76,22 +84,22 @@ body {
 }
 
 #auto h2 {
-  position: absolute;
-  font-size: 40px;
-  top: 145px;  
-  right: 50px;    
-  font-family: 'Seven Segment', monospace;
-}
-
-#popis{
     position: absolute;
-    font-size: 20px;
-    top: 220px;  
-    right: 20px;    
+    font-size: 40px;
+    top: 145px;
+    right: 50px;
     font-family: 'Seven Segment', monospace;
 }
 
-#close{
+#popis {
+    position: absolute;
+    font-size: 20px;
+    top: 220px;
+    right: 20px;
+    font-family: 'Seven Segment', monospace;
+}
+
+#close {
     position: relative;
     bottom: 210px;
     left: 70px;
@@ -101,12 +109,14 @@ body {
     cursor: pointer;
 }
 
-#button :active{
+#button :active {
     height: 80%;
     width: 80%;
 }
 
-
+#button img {
+    max-width: 600px;
+}
 
 
 .modal {
@@ -129,18 +139,19 @@ body {
 #nadpis {
     text-align: center;
     font-family: 'Seven Segment', monospace;
-    position: relative;    
+    position: relative;
     font-size: 35px;
 }
 
-#odstavec {
+#skore {
     font-family: 'Seven Segment', monospace;
-    font-size: 50px;
+    font-size: 80px;
     position: absolute;
     top: 20px;
+    color: rgb(255, 0, 0);
 }
 
-#klikPocet{
+#klikPocet {
     position: absolute;
     top: 290px;
     left: 65px;
@@ -148,7 +159,7 @@ body {
     font-size: 30px;
 }
 
-#autoPocet{
+#autoPocet {
     position: absolute;
     top: 290px;
     right: 70px;
